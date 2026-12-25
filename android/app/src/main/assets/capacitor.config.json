@@ -1,0 +1,9 @@
+{
+	"appId": "com.mastery.academy",
+	"appName": "MASTERY Academy",
+	"webDir": "out",
+	"backgroundColor": "#ffffff",
+	"android": {
+		"allowMixedContent": false
+	}
+}
